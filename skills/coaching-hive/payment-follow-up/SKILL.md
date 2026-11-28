@@ -2,7 +2,7 @@
 name: payment-follow-up
 description: Use when a lead said yes but hasn't paid, or a payment failed. Drafts a friendly payment reminder and flags it to the coach.
 version: 1.0.0
-author: Coaching Hive
+author: Coach Liam
 license: MIT
 metadata:
   hermes:
