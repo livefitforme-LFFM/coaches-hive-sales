@@ -2,7 +2,7 @@
 name: sales-call-prep
 description: Use before a booked sales or discovery call. Builds a one-page prep with the lead's situation, likely objections, the right offer and the questions to ask.
 version: 1.0.0
-author: Coaching Hive
+author: Coach Liam
 license: MIT
 metadata:
   hermes:
