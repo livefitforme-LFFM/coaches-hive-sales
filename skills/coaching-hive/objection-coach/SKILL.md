@@ -2,7 +2,7 @@
 name: objection-coach
 description: Use when the coach wants to practise, or after a lost call. Role-plays the lead and coaches the coach on objection handling.
 version: 1.0.0
-author: Coaching Hive
+author: Coach Liam
 license: MIT
 metadata:
   hermes:
