@@ -2,7 +2,7 @@
 name: call-recap
 description: Use after a sales call when the coach pastes the transcript or notes. Writes the recap, scores the call, and drafts the follow-up message.
 version: 1.0.0
-author: Coaching Hive
+author: Coach Liam
 license: MIT
 metadata:
   hermes:
