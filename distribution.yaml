@@ -2,9 +2,9 @@
 name: sales
 version: 1.0.0
 description: >-
-  Coaching Hive Sales for online coaches. Owns sales call prep, call recaps, proposals, objection practice, payment follow-ups and pipeline review. Draft-only; never changes a price or offer.
+  Coaches Hive Sales for online coaches. Owns sales call prep, call recaps, proposals, objection practice, payment follow-ups and pipeline review. Draft-only; never changes a price or offer.
 hermes_requires: ">=0.20.0"
-author: Coaching Hive
+author: Coach Liam
 license: MIT
 # Only these paths are installed and replaced on update. Memories, sessions,
 # keys, .env and skills the coach makes stay untouched.
