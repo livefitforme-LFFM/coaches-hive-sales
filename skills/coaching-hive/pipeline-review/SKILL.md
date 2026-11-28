@@ -2,7 +2,7 @@
 name: pipeline-review
 description: Use weekly or when the coach asks where deals stand. Lists every open lead by stage with the next action and owner.
 version: 1.0.0
-author: Coaching Hive
+author: Coach Liam
 license: MIT
 metadata:
   hermes:
