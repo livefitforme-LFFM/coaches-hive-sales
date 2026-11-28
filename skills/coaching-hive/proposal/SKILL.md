@@ -2,7 +2,7 @@
 name: proposal
 description: Use when a lead asks for details in writing. Drafts a short proposal using only the offer, price and terms saved in the second brain.
 version: 1.0.0
-author: Coaching Hive
+author: Coach Liam
 license: MIT
 metadata:
   hermes:
