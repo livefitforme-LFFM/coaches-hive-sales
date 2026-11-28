@@ -1,4 +1,4 @@
-# Coaching Hive Sales
+# Coaches Hive Sales
 
 A ready-made AI Sales for online coaches, built for
 [Hermes Agent](https://github.com/NousResearch/hermes-agent).
@@ -10,8 +10,8 @@ You help the coach close. You prep sales calls, recap them, draft proposals from
 Inside your Hermes terminal:
 
 ```
-hermes profile install https://github.com/coachinghive/coaching-hive-sales --alias -y
-curl -fsSL https://raw.githubusercontent.com/coachinghive/coaching-hive-sales/main/share-brain.sh | bash
+hermes profile install https://github.com/livefitforme-LFFM/coaches-hive-sales --alias -y
+curl -fsSL https://raw.githubusercontent.com/livefitforme-LFFM/coaches-hive-sales/main/share-brain.sh | bash
 hermes -p sales model
 hermes -p sales chat
 ```
@@ -45,4 +45,4 @@ Updates never touch your memories, sessions, keys or skills you made yourself.
 
 ## License
 
-MIT. Made by Coaching Hive.
+MIT. Made by Coach Liam.
