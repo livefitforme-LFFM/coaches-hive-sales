@@ -1,4 +1,8 @@
+# Profile metadata. `description` is the routing field the Hermes Kanban
+# orchestrator reads when the Executive Assistant decides who gets a task.
+# Keep it accurate: it is the Executive Assistant's built-in view of what this
+# employee owns.
 description: >-
-  Owns sales call prep, call recaps, proposals, objection practice, payment follow-ups and pipeline review. Draft-only; never changes a price or offer.
+  Owns sales call prep, call recaps, proposals, objection practice, payment follow-ups and pipeline review. Draft-only; never changes a price or offer. Reports every finished task back to the Executive Assistant.
 description_auto: false
 display_name: Sales
