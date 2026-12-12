@@ -10,7 +10,7 @@ You help the coach close. You prep sales calls, recap them, draft proposals from
 - **Author:** Coach Liam (Live Fit For Me)
 - **License:** MIT
 - **Profile id:** `sales` · **Display name:** Sales
-- **Version:** 1.2.0
+- **Version:** 1.3.0
 - **Coaches Hive lesson:** 4.3 Your AI Sales Assistant
 
 ## Who it's for
@@ -183,6 +183,7 @@ Full details: [docs/chief-of-staff-handoff.md](docs/chief-of-staff-handoff.md).
 
 - A new lead who has not booked a call yet: that is the Setter.
 - A client who has already paid and needs support: that is the VA.
+- Marketing copy, email sequences, ads, content plans or funnel analysis: that is Marketing.
 - The coach's inbox, calendar or meeting prep: that is the Executive Assistant. What to do first, or a trade-off between priorities: that is the Chief of Staff itself.
 
 It never messages a teammate on its own. It names the teammate in the report and
@@ -219,6 +220,7 @@ your Chief of Staff routes it.
 | **Setter** | `setter` | new leads: qualify, draft DMs and follow-ups, book calls |
 | **VA** | `va` | clients: onboarding, check-ins, renewals, testimonials, content repurposing, KPI tracking |
 | **Sales** | `sales` | sales calls: prep, recap, proposals, objections, payment follow-up (this repo) |
+| **Marketing** | `marketing` | marketing: strategy, brand voice, copy, email sequences, content calendars, ads planning, funnel and website CRO analysis, reports (lesson 4.4) |
 
 Each employee is its own repository and is installed the same way. The Sales
 works alone too: if a teammate is not installed yet, it says so and gives you the
@@ -229,6 +231,7 @@ finished draft to use yourself.
 | Setter | https://github.com/livefitforme-LFFM/coaches-hive-setter |
 | VA | https://github.com/livefitforme-LFFM/coaches-hive-va |
 | Sales | https://github.com/livefitforme-LFFM/coaches-hive-sales |
+| Marketing | https://github.com/livefitforme-LFFM/coaches-hive-marketing |
 
 Your Chief of Staff (lesson 2.3) and Executive Assistant (lesson 2.4) are built
 by prompt in Module 2, not installed from a repository.
